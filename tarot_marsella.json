@@ -1,0 +1,1296 @@
+{
+  "info": {
+    "nombre": "API Tarot de Marsella en Español",
+    "total_cartas": 78,
+    "arcanos_mayores": 22,
+    "arcanos_menores": 56,
+    "palos": [
+      "Bastos",
+      "Copas",
+      "Espadas",
+      "Oros"
+    ]
+  },
+  "arcanos_mayores": [
+    {
+      "numero": 0,
+      "nombre": "El Loco",
+      "derecho": [
+        "espontaneidad",
+        "libertad",
+        "despreocupacion",
+        "comienzo sin ataduras"
+      ],
+      "invertido": [
+        "imprudencia",
+        "dispersion",
+        "falta de rumbo",
+        "insensatez"
+      ],
+      "significado_derecho": "Representa el inicio de un viaje sin certezas, la espontaneidad y la libertad de actuar sin ataduras del pasado.",
+      "significado_invertido": "Advierte sobre la imprudencia, las decisiones tomadas sin pensar y la falta de rumbo."
+    },
+    {
+      "numero": 1,
+      "nombre": "El Mago",
+      "derecho": [
+        "habilidad",
+        "iniciativa",
+        "voluntad",
+        "recursos disponibles"
+      ],
+      "invertido": [
+        "manipulacion",
+        "indecision",
+        "mal uso del talento"
+      ],
+      "significado_derecho": "Simboliza la capacidad de transformar ideas en acciones concretas usando los recursos disponibles.",
+      "significado_invertido": "Indica manipulacion, engaño o el desperdicio del propio talento."
+    },
+    {
+      "numero": 2,
+      "nombre": "La Papisa",
+      "derecho": [
+        "intuicion",
+        "sabiduria interior",
+        "misterio",
+        "conocimiento oculto"
+      ],
+      "invertido": [
+        "secretos",
+        "superficialidad",
+        "negacion del saber interior"
+      ],
+      "significado_derecho": "Representa la sabiduria interior, la intuicion y el conocimiento que aun no se ha revelado.",
+      "significado_invertido": "Señala secretos ocultos, superficialidad o la negacion de la propia intuicion."
+    },
+    {
+      "numero": 3,
+      "nombre": "La Emperatriz",
+      "derecho": [
+        "fertilidad",
+        "abundancia",
+        "creatividad",
+        "maternidad"
+      ],
+      "invertido": [
+        "bloqueo creativo",
+        "dependencia",
+        "vanidad"
+      ],
+      "significado_derecho": "Simboliza la fertilidad, la abundancia y la creatividad en pleno florecimiento.",
+      "significado_invertido": "Puede indicar bloqueo creativo, dependencia excesiva o vanidad."
+    },
+    {
+      "numero": 4,
+      "nombre": "El Emperador",
+      "derecho": [
+        "autoridad",
+        "estructura",
+        "estabilidad",
+        "poder terrenal"
+      ],
+      "invertido": [
+        "rigidez",
+        "abuso de poder",
+        "autoritarismo"
+      ],
+      "significado_derecho": "Representa la autoridad, el orden y la estabilidad construida con esfuerzo.",
+      "significado_invertido": "Advierte sobre rigidez excesiva, autoritarismo o abuso de poder."
+    },
+    {
+      "numero": 5,
+      "nombre": "El Papa",
+      "derecho": [
+        "tradicion",
+        "guia espiritual",
+        "enseñanza",
+        "conformidad"
+      ],
+      "invertido": [
+        "dogmatismo",
+        "rebeldia",
+        "ruptura de normas"
+      ],
+      "significado_derecho": "Simboliza la tradicion, la guia espiritual y el aprendizaje a traves de la enseñanza.",
+      "significado_invertido": "Indica dogmatismo excesivo o, por el contrario, rebeldia frente a las normas."
+    },
+    {
+      "numero": 6,
+      "nombre": "Los Enamorados",
+      "derecho": [
+        "eleccion",
+        "amor",
+        "union",
+        "armonia"
+      ],
+      "invertido": [
+        "indecision",
+        "desequilibrio",
+        "eleccion equivocada"
+      ],
+      "significado_derecho": "Representa una eleccion importante guiada por el amor y la busqueda de armonia.",
+      "significado_invertido": "Señala indecision, desequilibrio o una eleccion que no fue la correcta."
+    },
+    {
+      "numero": 7,
+      "nombre": "El Carro",
+      "derecho": [
+        "victoria",
+        "determinacion",
+        "avance",
+        "control"
+      ],
+      "invertido": [
+        "perdida de control",
+        "conflictos internos",
+        "dispersion de fuerzas"
+      ],
+      "significado_derecho": "Simboliza la victoria lograda gracias a la determinacion y el control de fuerzas opuestas.",
+      "significado_invertido": "Indica perdida de control, conflictos internos o dispersion de energia."
+    },
+    {
+      "numero": 8,
+      "nombre": "La Justicia",
+      "derecho": [
+        "equilibrio",
+        "verdad",
+        "equidad",
+        "consecuencias"
+      ],
+      "invertido": [
+        "injusticia",
+        "deshonestidad",
+        "desequilibrio"
+      ],
+      "significado_derecho": "Representa el equilibrio, la verdad y las consecuencias justas de los actos.",
+      "significado_invertido": "Señala injusticia, deshonestidad o un desequilibrio que debe corregirse."
+    },
+    {
+      "numero": 9,
+      "nombre": "El Ermitaño",
+      "derecho": [
+        "introspeccion",
+        "sabiduria",
+        "soledad buscada",
+        "guia interior"
+      ],
+      "invertido": [
+        "aislamiento",
+        "soledad no deseada",
+        "terquedad"
+      ],
+      "significado_derecho": "Simboliza la busqueda interior, la sabiduria y el retiro voluntario para reflexionar.",
+      "significado_invertido": "Puede indicar aislamiento no deseado o terquedad ante los consejos ajenos."
+    },
+    {
+      "numero": 10,
+      "nombre": "La Rueda de la Fortuna",
+      "derecho": [
+        "ciclos",
+        "cambio",
+        "destino",
+        "oportunidad"
+      ],
+      "invertido": [
+        "mala suerte",
+        "resistencia al cambio",
+        "contratiempos"
+      ],
+      "significado_derecho": "Representa los ciclos de la vida, el cambio inevitable y las oportunidades que trae el destino.",
+      "significado_invertido": "Señala contratiempos, mala racha o resistencia a los cambios necesarios."
+    },
+    {
+      "numero": 11,
+      "nombre": "La Fuerza",
+      "derecho": [
+        "coraje",
+        "dominio de si",
+        "paciencia",
+        "fuerza interior"
+      ],
+      "invertido": [
+        "debilidad",
+        "duda",
+        "perdida de control"
+      ],
+      "significado_derecho": "Simboliza el coraje sereno, la paciencia y el dominio de los propios impulsos.",
+      "significado_invertido": "Indica debilidad, duda o perdida de control sobre las propias emociones."
+    },
+    {
+      "numero": 12,
+      "nombre": "El Colgado",
+      "derecho": [
+        "entrega",
+        "pausa",
+        "nueva perspectiva",
+        "sacrificio"
+      ],
+      "invertido": [
+        "estancamiento",
+        "resistencia",
+        "sacrificio inutil"
+      ],
+      "significado_derecho": "Representa la pausa voluntaria, la entrega y el cambio de perspectiva ante una situacion.",
+      "significado_invertido": "Señala estancamiento, resistencia al cambio o un sacrificio que no lleva a nada."
+    },
+    {
+      "numero": 13,
+      "nombre": "Arcano sin nombre (la Muerte)",
+      "derecho": [
+        "transformacion",
+        "final de ciclo",
+        "renovacion"
+      ],
+      "invertido": [
+        "estancamiento",
+        "miedo al cambio",
+        "resistencia a soltar"
+      ],
+      "significado_derecho": "Simboliza el final de una etapa y la transformacion necesaria para renacer.",
+      "significado_invertido": "Indica resistencia al cambio, estancamiento o miedo a soltar lo que ya termino."
+    },
+    {
+      "numero": 14,
+      "nombre": "La Templanza",
+      "derecho": [
+        "equilibrio",
+        "moderacion",
+        "armonia",
+        "paciencia"
+      ],
+      "invertido": [
+        "exceso",
+        "desarmonia",
+        "impaciencia"
+      ],
+      "significado_derecho": "Representa el equilibrio, la moderacion y la armonia entre fuerzas opuestas.",
+      "significado_invertido": "Señala excesos, desarmonia o impaciencia que rompen el equilibrio."
+    },
+    {
+      "numero": 15,
+      "nombre": "El Diablo",
+      "derecho": [
+        "atadura",
+        "materialismo",
+        "tentacion",
+        "deseo"
+      ],
+      "invertido": [
+        "liberacion",
+        "toma de conciencia",
+        "ruptura de cadenas"
+      ],
+      "significado_derecho": "Simboliza las ataduras materiales, la tentacion y los deseos que esclavizan.",
+      "significado_invertido": "Indica la toma de conciencia y la liberacion de aquello que ataba."
+    },
+    {
+      "numero": 16,
+      "nombre": "La Torre (Casa de Dios)",
+      "derecho": [
+        "ruptura",
+        "revelacion subita",
+        "caos",
+        "cambio brusco"
+      ],
+      "invertido": [
+        "cambio evitado",
+        "catastrofe evitada por poco",
+        "resistencia al colapso"
+      ],
+      "significado_derecho": "Representa una ruptura repentina que revela verdades ocultas y derrumba estructuras falsas.",
+      "significado_invertido": "Señala un cambio que se evita a duras penas o la resistencia a un colapso inevitable."
+    },
+    {
+      "numero": 17,
+      "nombre": "La Estrella",
+      "derecho": [
+        "esperanza",
+        "inspiracion",
+        "serenidad",
+        "fe en el futuro"
+      ],
+      "invertido": [
+        "desesperanza",
+        "desanimo",
+        "desconexion espiritual"
+      ],
+      "significado_derecho": "Simboliza la esperanza, la inspiracion y la fe renovada en el futuro.",
+      "significado_invertido": "Indica desesperanza, desanimo o desconexion de la propia guia interior."
+    },
+    {
+      "numero": 18,
+      "nombre": "La Luna",
+      "derecho": [
+        "ilusion",
+        "intuicion",
+        "miedos ocultos",
+        "subconsciente"
+      ],
+      "invertido": [
+        "confusion",
+        "engaño revelado",
+        "ansiedad"
+      ],
+      "significado_derecho": "Representa el mundo del subconsciente, la intuicion y los miedos que aun no se ven con claridad.",
+      "significado_invertido": "Señala confusion, ansiedad o un engaño que finalmente sale a la luz."
+    },
+    {
+      "numero": 19,
+      "nombre": "El Sol",
+      "derecho": [
+        "exito",
+        "vitalidad",
+        "alegria",
+        "claridad"
+      ],
+      "invertido": [
+        "pesimismo",
+        "exito retrasado",
+        "arrogancia"
+      ],
+      "significado_derecho": "Simboliza el exito, la vitalidad y la claridad plena tras un periodo de incertidumbre.",
+      "significado_invertido": "Indica pesimismo, arrogancia o un exito que tarda en llegar."
+    },
+    {
+      "numero": 20,
+      "nombre": "El Juicio",
+      "derecho": [
+        "renacimiento",
+        "llamado interior",
+        "perdon",
+        "evaluacion"
+      ],
+      "invertido": [
+        "autocritica excesiva",
+        "negacion",
+        "estancamiento"
+      ],
+      "significado_derecho": "Representa un renacimiento, un llamado interior a evaluar el camino recorrido.",
+      "significado_invertido": "Señala autocritica excesiva, negacion de la propia evolucion o estancamiento."
+    },
+    {
+      "numero": 21,
+      "nombre": "El Mundo",
+      "derecho": [
+        "plenitud",
+        "logro",
+        "integracion",
+        "viaje completado"
+      ],
+      "invertido": [
+        "incompletitud",
+        "estancamiento",
+        "falta de cierre"
+      ],
+      "significado_derecho": "Simboliza la plenitud, el logro completo de un ciclo y la integracion de todas las partes.",
+      "significado_invertido": "Indica falta de cierre, incompletitud o un ciclo que aun no termina de resolverse."
+    }
+  ],
+  "arcanos_menores": {
+    "bastos": [
+      {
+        "numero": 1,
+        "nombre": "As de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "nuevo comienzo",
+          "energia creativa",
+          "impulso"
+        ],
+        "invertido": [
+          "falta de direccion",
+          "energia bloqueada"
+        ],
+        "significado_derecho": "Marca el inicio de un proyecto con energia y entusiasmo renovado.",
+        "significado_invertido": "La energia creativa esta bloqueada o mal dirigida."
+      },
+      {
+        "numero": 2,
+        "nombre": "Dos de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "planificacion",
+          "decisiones",
+          "dominio personal"
+        ],
+        "invertido": [
+          "miedo a decidir",
+          "falta de planificacion"
+        ],
+        "significado_derecho": "Representa la planificacion de nuevos proyectos y el dominio sobre el propio destino.",
+        "significado_invertido": "Indica miedo a tomar decisiones o falta de planificacion."
+      },
+      {
+        "numero": 3,
+        "nombre": "Tres de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "expansion",
+          "prevision",
+          "resultados en camino"
+        ],
+        "invertido": [
+          "retrasos",
+          "obstaculos imprevistos"
+        ],
+        "significado_derecho": "Simboliza la expansion de un proyecto y los primeros resultados visibles.",
+        "significado_invertido": "Señala retrasos u obstaculos que frenan el avance."
+      },
+      {
+        "numero": 4,
+        "nombre": "Cuatro de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "celebracion",
+          "estabilidad",
+          "hogar"
+        ],
+        "invertido": [
+          "inestabilidad",
+          "celebracion postergada"
+        ],
+        "significado_derecho": "Representa la celebracion de un logro y la estabilidad alcanzada.",
+        "significado_invertido": "Indica inestabilidad o una celebracion que se posterga."
+      },
+      {
+        "numero": 5,
+        "nombre": "Cinco de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "competencia",
+          "conflicto menor",
+          "desafio"
+        ],
+        "invertido": [
+          "evitacion de conflictos",
+          "tension no resuelta"
+        ],
+        "significado_derecho": "Simboliza la competencia sana y los desafios que ponen a prueba las habilidades.",
+        "significado_invertido": "Señala evitacion de conflictos necesarios o tensiones sin resolver."
+      },
+      {
+        "numero": 6,
+        "nombre": "Seis de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "victoria",
+          "reconocimiento",
+          "exito publico"
+        ],
+        "invertido": [
+          "orgullo excesivo",
+          "exito retrasado"
+        ],
+        "significado_derecho": "Representa la victoria y el reconocimiento publico por el esfuerzo realizado.",
+        "significado_invertido": "Indica orgullo excesivo o un exito que tarda en llegar."
+      },
+      {
+        "numero": 7,
+        "nombre": "Siete de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "defensa de posicion",
+          "perseverancia",
+          "resistencia"
+        ],
+        "invertido": [
+          "agotamiento",
+          "ceder terreno"
+        ],
+        "significado_derecho": "Simboliza la defensa firme de una posicion frente a la adversidad.",
+        "significado_invertido": "Señala agotamiento o la necesidad de ceder terreno."
+      },
+      {
+        "numero": 8,
+        "nombre": "Ocho de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "rapidez",
+          "movimiento",
+          "noticias veloces"
+        ],
+        "invertido": [
+          "retrasos",
+          "frustracion por lentitud"
+        ],
+        "significado_derecho": "Representa la rapidez de los acontecimientos y noticias que llegan velozmente.",
+        "significado_invertido": "Indica retrasos y frustracion por la lentitud de los sucesos."
+      },
+      {
+        "numero": 9,
+        "nombre": "Nueve de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "resiliencia",
+          "ultima defensa",
+          "cautela aprendida"
+        ],
+        "invertido": [
+          "agotamiento",
+          "paranoia defensiva"
+        ],
+        "significado_derecho": "Simboliza la resiliencia y la cautela ganada tras experiencias dificiles.",
+        "significado_invertido": "Señala agotamiento extremo o una actitud defensiva excesiva."
+      },
+      {
+        "numero": 10,
+        "nombre": "Diez de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "carga",
+          "responsabilidad",
+          "esfuerzo final"
+        ],
+        "invertido": [
+          "sobrecarga",
+          "delegar es necesario"
+        ],
+        "significado_derecho": "Representa la carga de responsabilidades cerca de la meta final.",
+        "significado_invertido": "Indica sobrecarga y la necesidad urgente de delegar."
+      },
+      {
+        "numero": "Sota",
+        "nombre": "Sota de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "entusiasmo",
+          "mensajero de novedades",
+          "curiosidad"
+        ],
+        "invertido": [
+          "impulsividad",
+          "falta de direccion"
+        ],
+        "significado_derecho": "Simboliza el entusiasmo juvenil y la llegada de novedades interesantes.",
+        "significado_invertido": "Señala impulsividad o falta de direccion clara."
+      },
+      {
+        "numero": "Caballo",
+        "nombre": "Caballo de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "accion rapida",
+          "aventura",
+          "pasion"
+        ],
+        "invertido": [
+          "impaciencia",
+          "imprudencia"
+        ],
+        "significado_derecho": "Representa la accion rapida, la aventura y la pasion por nuevos desafios.",
+        "significado_invertido": "Indica impaciencia o imprudencia al actuar."
+      },
+      {
+        "numero": "Reina",
+        "nombre": "Reina de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "confianza",
+          "independencia",
+          "calidez"
+        ],
+        "invertido": [
+          "celos",
+          "terquedad",
+          "egocentrismo"
+        ],
+        "significado_derecho": "Simboliza la confianza en si misma, la independencia y la calidez personal.",
+        "significado_invertido": "Señala celos, terquedad o actitudes egocentricas."
+      },
+      {
+        "numero": "Rey",
+        "nombre": "Rey de Bastos",
+        "palo": "Bastos",
+        "derecho": [
+          "liderazgo",
+          "vision",
+          "carisma"
+        ],
+        "invertido": [
+          "autoritarismo",
+          "impulsividad",
+          "arrogancia"
+        ],
+        "significado_derecho": "Representa el liderazgo carismatico y la vision de futuro.",
+        "significado_invertido": "Indica autoritarismo, impulsividad o arrogancia en el mando."
+      }
+    ],
+    "copas": [
+      {
+        "numero": 1,
+        "nombre": "As de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "nuevo amor",
+          "apertura emocional",
+          "plenitud afectiva"
+        ],
+        "invertido": [
+          "emociones reprimidas",
+          "oportunidad perdida"
+        ],
+        "significado_derecho": "Marca el inicio de un nuevo amor o una apertura emocional plena.",
+        "significado_invertido": "Indica emociones reprimidas o una oportunidad afectiva perdida."
+      },
+      {
+        "numero": 2,
+        "nombre": "Dos de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "union",
+          "conexion mutua",
+          "sociedad"
+        ],
+        "invertido": [
+          "desequilibrio en la relacion",
+          "ruptura"
+        ],
+        "significado_derecho": "Representa la union y la conexion mutua entre dos personas.",
+        "significado_invertido": "Señala desequilibrio en la relacion o una posible ruptura."
+      },
+      {
+        "numero": 3,
+        "nombre": "Tres de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "amistad",
+          "celebracion compartida",
+          "comunidad"
+        ],
+        "invertido": [
+          "exceso",
+          "conflictos grupales"
+        ],
+        "significado_derecho": "Simboliza la amistad, la celebracion compartida y el sentido de comunidad.",
+        "significado_invertido": "Indica excesos o conflictos dentro de un grupo."
+      },
+      {
+        "numero": 4,
+        "nombre": "Cuatro de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "apatia",
+          "introspeccion",
+          "insatisfaccion"
+        ],
+        "invertido": [
+          "nueva motivacion",
+          "salir del estancamiento"
+        ],
+        "significado_derecho": "Representa un momento de apatia e introspeccion frente a lo que ya se tiene.",
+        "significado_invertido": "Señala el surgimiento de nueva motivacion para salir del estancamiento."
+      },
+      {
+        "numero": 5,
+        "nombre": "Cinco de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "perdida",
+          "decepcion",
+          "duelo"
+        ],
+        "invertido": [
+          "aceptacion",
+          "recuperacion tras la perdida"
+        ],
+        "significado_derecho": "Simboliza una perdida o decepcion que provoca dolor emocional.",
+        "significado_invertido": "Indica la aceptacion y recuperacion tras un momento dificil."
+      },
+      {
+        "numero": 6,
+        "nombre": "Seis de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "nostalgia",
+          "recuerdos",
+          "generosidad"
+        ],
+        "invertido": [
+          "apego al pasado",
+          "idealizacion"
+        ],
+        "significado_derecho": "Representa la nostalgia, los buenos recuerdos y la generosidad desinteresada.",
+        "significado_invertido": "Señala un apego excesivo al pasado o su idealizacion."
+      },
+      {
+        "numero": 7,
+        "nombre": "Siete de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "opciones multiples",
+          "fantasia",
+          "ilusiones"
+        ],
+        "invertido": [
+          "claridad",
+          "decision concreta"
+        ],
+        "significado_derecho": "Simboliza multiples opciones y la fantasia que puede confundir el juicio.",
+        "significado_invertido": "Indica la llegada de claridad y una decision concreta."
+      },
+      {
+        "numero": 8,
+        "nombre": "Ocho de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "abandono",
+          "busqueda de significado",
+          "alejamiento"
+        ],
+        "invertido": [
+          "miedo al cambio",
+          "quedarse por comodidad"
+        ],
+        "significado_derecho": "Representa el abandono de algo conocido en busqueda de un significado mas profundo.",
+        "significado_invertido": "Señala miedo al cambio o permanecer por simple comodidad."
+      },
+      {
+        "numero": 9,
+        "nombre": "Nueve de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "satisfaccion",
+          "deseo cumplido",
+          "bienestar"
+        ],
+        "invertido": [
+          "complacencia excesiva",
+          "insatisfaccion oculta"
+        ],
+        "significado_derecho": "Simboliza la satisfaccion y el cumplimiento de un deseo importante.",
+        "significado_invertido": "Indica complacencia excesiva o una insatisfaccion oculta bajo la superficie."
+      },
+      {
+        "numero": 10,
+        "nombre": "Diez de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "felicidad familiar",
+          "armonia duradera",
+          "plenitud emocional"
+        ],
+        "invertido": [
+          "conflictos familiares",
+          "ruptura de la armonia"
+        ],
+        "significado_derecho": "Representa la felicidad familiar y una armonia emocional duradera.",
+        "significado_invertido": "Señala conflictos familiares o la ruptura de dicha armonia."
+      },
+      {
+        "numero": "Sota",
+        "nombre": "Sota de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "sensibilidad",
+          "mensajes emocionales",
+          "creatividad naciente"
+        ],
+        "invertido": [
+          "inmadurez emocional",
+          "decepcion"
+        ],
+        "significado_derecho": "Simboliza la sensibilidad, mensajes emocionales y una creatividad en desarrollo.",
+        "significado_invertido": "Señala inmadurez emocional o una decepcion sentimental."
+      },
+      {
+        "numero": "Caballo",
+        "nombre": "Caballo de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "romance",
+          "propuesta",
+          "idealismo"
+        ],
+        "invertido": [
+          "promesas vacias",
+          "desilusion"
+        ],
+        "significado_derecho": "Representa el romance, una propuesta o el idealismo amoroso.",
+        "significado_invertido": "Indica promesas vacias o una desilusion sentimental."
+      },
+      {
+        "numero": "Reina",
+        "nombre": "Reina de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "empatia",
+          "intuicion",
+          "cuidado emocional"
+        ],
+        "invertido": [
+          "hipersensibilidad",
+          "dependencia emocional"
+        ],
+        "significado_derecho": "Simboliza la empatia, la intuicion y el cuidado emocional hacia los demas.",
+        "significado_invertido": "Señala hipersensibilidad o dependencia emocional excesiva."
+      },
+      {
+        "numero": "Rey",
+        "nombre": "Rey de Copas",
+        "palo": "Copas",
+        "derecho": [
+          "control emocional",
+          "sabiduria afectiva",
+          "diplomacia"
+        ],
+        "invertido": [
+          "manipulacion emocional",
+          "frialdad"
+        ],
+        "significado_derecho": "Representa el control emocional maduro y la sabiduria en los afectos.",
+        "significado_invertido": "Indica manipulacion emocional o frialdad en el trato."
+      }
+    ],
+    "espadas": [
+      {
+        "numero": 1,
+        "nombre": "As de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "claridad mental",
+          "verdad",
+          "nueva idea"
+        ],
+        "invertido": [
+          "confusion",
+          "abuso de poder mental"
+        ],
+        "significado_derecho": "Marca la llegada de claridad mental y una idea o verdad reveladora.",
+        "significado_invertido": "Indica confusion mental o el abuso del poder de la palabra."
+      },
+      {
+        "numero": 2,
+        "nombre": "Dos de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "indecision",
+          "equilibrio tenso",
+          "tregua"
+        ],
+        "invertido": [
+          "bloqueo mental",
+          "decision forzada"
+        ],
+        "significado_derecho": "Representa una indecision dificil y un equilibrio tenso entre dos opciones.",
+        "significado_invertido": "Señala bloqueo mental o una decision tomada por presion externa."
+      },
+      {
+        "numero": 3,
+        "nombre": "Tres de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "dolor",
+          "ruptura",
+          "decepcion"
+        ],
+        "invertido": [
+          "sanacion",
+          "perdon",
+          "superacion del dolor"
+        ],
+        "significado_derecho": "Simboliza el dolor emocional y una ruptura o decepcion significativa.",
+        "significado_invertido": "Indica sanacion, perdon y la superacion gradual del dolor."
+      },
+      {
+        "numero": 4,
+        "nombre": "Cuatro de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "descanso",
+          "recuperacion",
+          "retiro"
+        ],
+        "invertido": [
+          "agotamiento por falta de descanso",
+          "regreso forzado"
+        ],
+        "significado_derecho": "Representa la necesidad de descanso y recuperacion tras un esfuerzo intenso.",
+        "significado_invertido": "Señala agotamiento por falta de descanso o un regreso forzado a la accion."
+      },
+      {
+        "numero": 5,
+        "nombre": "Cinco de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "conflicto",
+          "victoria a costa de otros",
+          "tension"
+        ],
+        "invertido": [
+          "reconciliacion",
+          "aprender de la derrota"
+        ],
+        "significado_derecho": "Simboliza un conflicto donde la victoria tiene un alto costo personal.",
+        "significado_invertido": "Indica reconciliacion o aprendizaje a partir de una derrota."
+      },
+      {
+        "numero": 6,
+        "nombre": "Seis de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "transicion",
+          "alejamiento de problemas",
+          "avance"
+        ],
+        "invertido": [
+          "resistencia al cambio",
+          "estancamiento"
+        ],
+        "significado_derecho": "Representa una transicion hacia aguas mas calmas, dejando atras los problemas.",
+        "significado_invertido": "Señala resistencia al cambio o un estancamiento persistente."
+      },
+      {
+        "numero": 7,
+        "nombre": "Siete de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "estrategia",
+          "engaño",
+          "actuar en solitario"
+        ],
+        "invertido": [
+          "confesion",
+          "consecuencias de la deshonestidad"
+        ],
+        "significado_derecho": "Simboliza la estrategia, el actuar en solitario e incluso cierto engaño.",
+        "significado_invertido": "Indica una confesion o las consecuencias de una accion deshonesta."
+      },
+      {
+        "numero": 8,
+        "nombre": "Ocho de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "sensacion de atrapamiento",
+          "autolimitacion"
+        ],
+        "invertido": [
+          "liberacion",
+          "nueva perspectiva"
+        ],
+        "significado_derecho": "Representa la sensacion de estar atrapado por limitaciones propias.",
+        "significado_invertido": "Señala liberacion y una nueva perspectiva ante la situacion."
+      },
+      {
+        "numero": 9,
+        "nombre": "Nueve de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "angustia",
+          "preocupacion",
+          "pesadillas"
+        ],
+        "invertido": [
+          "alivio",
+          "esperanza tras la ansiedad"
+        ],
+        "significado_derecho": "Simboliza la angustia, la preocupacion excesiva y el sufrimiento mental.",
+        "significado_invertido": "Indica alivio y esperanza despues de un periodo de ansiedad."
+      },
+      {
+        "numero": 10,
+        "nombre": "Diez de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "final doloroso",
+          "colapso",
+          "tocar fondo"
+        ],
+        "invertido": [
+          "recuperacion",
+          "resistencia al final inevitable"
+        ],
+        "significado_derecho": "Representa un final doloroso, pero tambien el punto mas bajo antes de mejorar.",
+        "significado_invertido": "Señala el inicio de la recuperacion o la resistencia a aceptar un final."
+      },
+      {
+        "numero": "Sota",
+        "nombre": "Sota de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "curiosidad intelectual",
+          "vigilancia",
+          "nuevas ideas"
+        ],
+        "invertido": [
+          "chismes",
+          "imprudencia verbal"
+        ],
+        "significado_derecho": "Simboliza la curiosidad intelectual, la vigilancia y las nuevas ideas.",
+        "significado_invertido": "Señala chismes o imprudencia al hablar."
+      },
+      {
+        "numero": "Caballo",
+        "nombre": "Caballo de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "accion decidida",
+          "ambicion",
+          "rapidez mental"
+        ],
+        "invertido": [
+          "imprudencia",
+          "agresividad"
+        ],
+        "significado_derecho": "Representa la accion decidida, la ambicion y la rapidez de pensamiento.",
+        "significado_invertido": "Indica imprudencia o agresividad al actuar."
+      },
+      {
+        "numero": "Reina",
+        "nombre": "Reina de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "independencia",
+          "claridad",
+          "honestidad directa"
+        ],
+        "invertido": [
+          "frialdad",
+          "crueldad verbal"
+        ],
+        "significado_derecho": "Simboliza la independencia, la claridad mental y la honestidad directa.",
+        "significado_invertido": "Señala frialdad o crueldad en las palabras."
+      },
+      {
+        "numero": "Rey",
+        "nombre": "Rey de Espadas",
+        "palo": "Espadas",
+        "derecho": [
+          "autoridad intelectual",
+          "justicia",
+          "logica"
+        ],
+        "invertido": [
+          "rigidez",
+          "tirania mental"
+        ],
+        "significado_derecho": "Representa la autoridad intelectual, la justicia y el pensamiento logico.",
+        "significado_invertido": "Indica rigidez excesiva o una forma tirana de imponer ideas."
+      }
+    ],
+    "oros": [
+      {
+        "numero": 1,
+        "nombre": "As de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "nueva oportunidad material",
+          "prosperidad naciente"
+        ],
+        "invertido": [
+          "oportunidad perdida",
+          "inestabilidad financiera"
+        ],
+        "significado_derecho": "Marca el inicio de una oportunidad material o economica prometedora.",
+        "significado_invertido": "Indica una oportunidad perdida o inestabilidad financiera."
+      },
+      {
+        "numero": 2,
+        "nombre": "Dos de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "equilibrio",
+          "adaptacion",
+          "malabares"
+        ],
+        "invertido": [
+          "desorganizacion",
+          "sobrecarga"
+        ],
+        "significado_derecho": "Representa el equilibrio y la capacidad de adaptarse ante multiples tareas.",
+        "significado_invertido": "Señala desorganizacion o una sobrecarga dificil de sostener."
+      },
+      {
+        "numero": 3,
+        "nombre": "Tres de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "trabajo en equipo",
+          "habilidad",
+          "reconocimiento profesional"
+        ],
+        "invertido": [
+          "falta de cooperacion",
+          "trabajo mediocre"
+        ],
+        "significado_derecho": "Simboliza el trabajo en equipo y el reconocimiento por la habilidad demostrada.",
+        "significado_invertido": "Indica falta de cooperacion o un trabajo realizado sin compromiso."
+      },
+      {
+        "numero": 4,
+        "nombre": "Cuatro de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "seguridad",
+          "control",
+          "posesividad"
+        ],
+        "invertido": [
+          "avaricia",
+          "apego excesivo a lo material"
+        ],
+        "significado_derecho": "Representa la busqueda de seguridad y control sobre los recursos propios.",
+        "significado_invertido": "Señala avaricia o un apego excesivo a lo material."
+      },
+      {
+        "numero": 5,
+        "nombre": "Cinco de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "dificultad economica",
+          "exclusion",
+          "carencia"
+        ],
+        "invertido": [
+          "recuperacion",
+          "ayuda inesperada"
+        ],
+        "significado_derecho": "Simboliza una dificultad economica y la sensacion de exclusion o carencia.",
+        "significado_invertido": "Indica recuperacion o la llegada de ayuda inesperada."
+      },
+      {
+        "numero": 6,
+        "nombre": "Seis de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "generosidad",
+          "reciprocidad",
+          "ayuda"
+        ],
+        "invertido": [
+          "deudas",
+          "desequilibrio en el dar y recibir"
+        ],
+        "significado_derecho": "Representa la generosidad y el intercambio equilibrado entre dar y recibir.",
+        "significado_invertido": "Señala deudas o un desequilibrio en esa reciprocidad."
+      },
+      {
+        "numero": 7,
+        "nombre": "Siete de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "paciencia",
+          "inversion a largo plazo",
+          "evaluacion"
+        ],
+        "invertido": [
+          "impaciencia",
+          "resultados insuficientes"
+        ],
+        "significado_derecho": "Simboliza la paciencia necesaria para que una inversion de frutos.",
+        "significado_invertido": "Indica impaciencia o resultados que aun no son suficientes."
+      },
+      {
+        "numero": 8,
+        "nombre": "Ocho de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "dedicacion",
+          "aprendizaje",
+          "maestria en desarrollo"
+        ],
+        "invertido": [
+          "trabajo mediocre",
+          "falta de compromiso"
+        ],
+        "significado_derecho": "Representa la dedicacion al aprendizaje y el desarrollo de una habilidad.",
+        "significado_invertido": "Señala un trabajo mediocre o falta de compromiso con la tarea."
+      },
+      {
+        "numero": 9,
+        "nombre": "Nueve de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "independencia economica",
+          "disfrute",
+          "autosuficiencia"
+        ],
+        "invertido": [
+          "dependencia",
+          "derroche"
+        ],
+        "significado_derecho": "Simboliza la independencia economica alcanzada gracias al propio esfuerzo.",
+        "significado_invertido": "Indica dependencia de otros o un derroche de recursos."
+      },
+      {
+        "numero": 10,
+        "nombre": "Diez de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "herencia",
+          "riqueza duradera",
+          "legado familiar"
+        ],
+        "invertido": [
+          "perdidas economicas",
+          "disputas familiares"
+        ],
+        "significado_derecho": "Representa la riqueza duradera, la herencia y el legado familiar.",
+        "significado_invertido": "Señala perdidas economicas o disputas dentro de la familia."
+      },
+      {
+        "numero": "Sota",
+        "nombre": "Sota de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "nuevas oportunidades de estudio o trabajo",
+          "curiosidad practica"
+        ],
+        "invertido": [
+          "procrastinacion",
+          "falta de compromiso"
+        ],
+        "significado_derecho": "Simboliza nuevas oportunidades de estudio o trabajo y curiosidad practica.",
+        "significado_invertido": "Señala procrastinacion o falta de compromiso con los proyectos."
+      },
+      {
+        "numero": "Caballo",
+        "nombre": "Caballo de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "constancia",
+          "responsabilidad",
+          "rutina productiva"
+        ],
+        "invertido": [
+          "estancamiento",
+          "pereza"
+        ],
+        "significado_derecho": "Representa la constancia, la responsabilidad y una rutina productiva.",
+        "significado_invertido": "Indica estancamiento o pereza frente a las obligaciones."
+      },
+      {
+        "numero": "Reina",
+        "nombre": "Reina de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "abundancia",
+          "generosidad practica",
+          "cuidado material"
+        ],
+        "invertido": [
+          "descuido",
+          "materialismo excesivo"
+        ],
+        "significado_derecho": "Simboliza la abundancia y el cuidado practico de los recursos y las personas.",
+        "significado_invertido": "Señala descuido o un materialismo excesivo."
+      },
+      {
+        "numero": "Rey",
+        "nombre": "Rey de Oros",
+        "palo": "Oros",
+        "derecho": [
+          "exito material",
+          "liderazgo empresarial",
+          "seguridad"
+        ],
+        "invertido": [
+          "avaricia",
+          "obsesion por el control financiero"
+        ],
+        "significado_derecho": "Representa el exito material consolidado y el liderazgo en los negocios.",
+        "significado_invertido": "Indica avaricia u obsesion excesiva por el control financiero."
+      }
+    ]
+  }
+}
